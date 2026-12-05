@@ -1,4 +1,4 @@
-## Hi 👋, I'm a PhD student at the LIS Lab at the Ecole Centrale Méditerranée
+## Hi 👋, I'm a Postdoctoral Researcher at the LIS Lab at Aix-Marseille University
 <p align="left">
   <a href="https://github.com/MohamedNennouche?tab=followers">
     <img alt="GitHub followers" src="https://img.shields.io/github/followers/MohamedNennouche?color=green&logo=github">
@@ -11,62 +11,14 @@
   </a> 
 </p>
 
-### Now
-- :mag: PhD student on Underwater Wireless Optical Communication and Deep Learning in Signal Processing field
-- :fire: Interested in the use of Machine Learning and Deep Learning in wireless communications
-- :calendar: Looking for contributing to python based open source projects and Machine Learning and Deep Learning competitions
-
-### Bio
-- 🏢 I'm currently PhD Student at **Laboratoire d'Informatique & des Systèmes at Centrale Méditerranée**
-- ⚙️ I use daily: `.py`, `.sql`, `.ipynb`, `.json`,  `.md`, `.c`, `.cpp` and `.js`
-- 🌱 Learning all about **Data science** and **Machine Learning**
-- 💬 Ping me about **Python**, **Web scraping**, **Machine Learning**, **Deep Learning**, **Computer Vision**, **Signal processing**, **Optics**
-- 📫 Reach me: [linkedin.com/mohamed-nennouche/](https://www.linkedin.com/in/mohamed-nennouche/)
-- :email: Send me an email to moohaameed.nennouche@gmail.com
-- 📝 Checkout my [Resume](./files/cv.pdf).
-
-### My current stack
-<img height="48" src="img/python.svg" alt="python"> <img height="48" src="img/postgresql.svg" alt="postgresql"> <img height="48" src="img/Linux.svg" alt="Linux"> <img height="48" src="img/aws.svg" alt="AWS"> <img height="48" src="img/amazon-s3.svg" alt="Amazon S3"> <img height="48" src="img/aws-redshift.svg" alt="Amazon Redshift"> <img height="48" src="img/Git.svg" alt="Git">
-
-### Data visualization tools used
-<img height="48" src="img/google-data-studio.svg" alt="Google Data Studio"> <img height="48" src="img/amazon-quicksight.svg" alt="Amazon Quicksight"> <img height="48" src="img/Power_BI.svg" alt="Power BI">
-
-### Python libraries mastered
-<img height="48" src="img/pandas.svg" alt="Pandas"> <img height="48" src="img/numpy.svg" alt="Numpy"> <img height="48" src="img/Matplotlib.svg" alt="Matplotlib"> <img height="48" src="img/seaborn.svg" alt="Seaborn"> <img height="48" src="img/Scikitlearn.svg" alt="Scikitlearn"> <img height="48" src="img/keras.svg" alt="Keras"> <img height="48" src="img/tensorflow.svg" alt="Tensorflow"> <img height="48" src="img/pytorch-icon.svg" alt="Pytorch"> <img height="48" src="img/OpenCV.svg" alt="OpenCV"> <img height="48" src="img/selenium.svg" alt="Selenium"> 
-
-### Softwares and tools I use daily
-<img height="48" src="img/vscode.svg" alt="vscode"> <img height="48" src="img/DBeaver.svg" alt="DBeaver"> <img height="48" src="img/datagrip.svg" alt="datagrip"> <img height="48" src="img/s3browser.png" alt="s3 browser"> <img height="48" src="img/postman.svg" alt="postman"> <img height="48" src="img/colab.svg" alt="Google colab"> <img height="48" src="img/Gradient.png" alt="Paperspace Gradient"> <img height="48" src="img/notion.svg" alt="Notion"> <img height="48" src="img/Obsidian.svg" alt="Obsidian">
-
-### Development Stuffs
-
-#### :trophy: Github Profile trophy
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=MohamedNennouche&theme=onedark)](https://github.com/MohamedNennouche/github-profile-trophy)
-
-</div>
-
-#### ⚡ Github Stats
-
-<table>
-  <tr>
-    <td>
-      <a href="https://github.com/anuraghazra/github-readme-stats"> <img src="https://github-readme-stats.vercel.app/api?username=MohamedNennouche&show_icons=true&hide_border=true&&count_private=true&include_all_commits=true&theme=tokyonight" alt="Mohamed Nennouche's GitHub Stats" /> </a>
-    </td>
-    <td>
-      <a href="https://github.com/anuraghazra/github-readme-stats"> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MohamedNennouche&show_icons=true&hide_border=true&layout=compact&langs_count=8&theme=tokyonight" alt="Top Languages" /> </a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan=2 align="center">
-      <a href="https://git.io/streak-stats"> <img src="https://streak-stats.demolab.com?user=MohamedNennouche&theme=tokyonight&hide_border=true" alt="Mohamed Nennouche's GitHub Readme Streak Stats" /> </a>
-    </td>
-  </tr>
-</table>
-
-
-#### :chart_with_upwards_trend: Competitions
-Coming soon
+- Co-Founder of Algerian Student Research Network (website soon).
+- Co-Founder and Communication Manager of QKD-SIG Special Interest Group (website soon).
+- Member of New Algeria Group, [see our projects](https://github.com/new-algeria).
+- My research focuses on wireless optical communications (underwater, terrestrial, and space-based), semantic and task-oriented communications, and the design of digital twins for multi-drone systems.
+- I'm open to any opportunities for collaboration in these areas—please feel free to contact me on LinkedIn or by email
+- Reach me: [linkedin.com/mohamed-nennouche/](https://www.linkedin.com/in/mohamed-nennouche/)
+- Send me an email to moohaameed.nennouche@gmail.com / mohamed.nennouche@lis-lab.fr
+- For more details (and my updated CV), visit [my personal website](https://mohamednennouche.github.io/)
 
 ### Connect with me
 <div id="social-media" style="text-align:left">
